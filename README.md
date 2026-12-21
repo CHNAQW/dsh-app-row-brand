@@ -22,6 +22,8 @@ Independent users are strongly discouraged from using Claude or any Anthropic-po
 
 # dsh-app-row-brand
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/CHNAQW/dsh-app-row-brand/blob/main/LICENSE)
+
 [English](README.md) | [中文](README.zh.md)
 
 Puts your own image and text inside the **window title bar** of the DeepSeek

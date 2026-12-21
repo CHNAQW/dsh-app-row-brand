@@ -22,6 +22,8 @@ Independent users are strongly discouraged from using Claude or any Anthropic-po
 
 # dsh-app-row-brand
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/CHNAQW/dsh-app-row-brand/blob/main/LICENSE)
+
 把你的图片和文字放进 DeepSeek Harness **桌面端窗口标题栏**——就是收起侧边栏、原生「应用 / 编辑」菜单、最小化 / 最大化 / 关闭按钮所在的那一条 40px 横栏。内容在「设置 → 标题栏」里编辑。
 
 ## 功能
