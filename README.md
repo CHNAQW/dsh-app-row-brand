@@ -101,4 +101,6 @@ extends: `@deepseek-ai/dsh-client-ui-layout` (frame + `shell.overlay`) and
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+The [CHNAQW Software License v1.1](./LICENSE) permits use, modification, redistribution, sublicensing and sale, including commercial use, subject to its terms. Keep the copyright notice and the complete license with copies or substantial portions of the software.
+
+**[Anthropic and Claude exclusions](./NO-CLAUDE.md)** apply to every grant. Anthropic and other excluded parties receive no license. No user may use the work for training involving covered models or in ways that confer a material benefit on a covered entity or model, including in third-party and offline deployments.

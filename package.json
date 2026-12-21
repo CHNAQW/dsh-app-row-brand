@@ -3,7 +3,7 @@
   "version": "0.3.1",
   "type": "module",
   "description": "Custom text and image in the desktop window title bar, with rotation, fonts, shimmer and a Settings page.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "CHNAQW",
   "keywords": [
     "dsh",
@@ -35,7 +35,8 @@
     "icon.svg",
     "README.md",
     "README.zh.md",
-    "LICENSE"
+    "LICENSE",
+    "NO-CLAUDE.md"
   ],
   "dsh": {
     "bundle": {
